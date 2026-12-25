@@ -1,13 +1,24 @@
-# Dashboard
+# Sales Analytics Dashboard
 
-**View Dashboard**
-https://nishantsingh359-sales-dashboard-app-budvdm.streamlit.app/
+An interactive dashboard for exploring sales, customer, and product performance. Built with Streamlit.
 
-## Sales
-<img width="1914" height="1038" alt="image" src="https://github.com/user-attachments/assets/0e699488-5d6c-4d8a-b4f7-6242968ac975" />
+[Open the live dashboard](https://nishantsingh359-sales-dashboard-app-budvdm.streamlit.app/)
 
-## Customer
-<img width="1920" height="1037" alt="Customer Dashboard" src="https://github.com/user-attachments/assets/74c6b4ad-a557-466a-89ce-d3b8167bacc2" />
+## Dashboard sections
 
-## Product
-<img width="1920" height="1038" alt="image" src="https://github.com/user-attachments/assets/c0474b35-2a5e-4a01-b5eb-970968f4a4ab" />
+- **Sales** — Orders, revenue, profit, quantity, and average order value, with revenue trends and breakdowns by country, category, and product.
+- **Customer** — Customer totals, active and repeat customers, average revenue per user, purchase frequency, and customer breakdowns by demographics and country.
+- **Product** — Product counts by category, subcategory, and product line, plus the top products by revenue.
+
+Sales and Customer pages can be filtered by year, gender, marital status, and age group. Product can be filtered by product-added year.
+
+## Data
+
+The dashboard reads these local CSV files:
+
+| File | Contents |
+| --- | --- |
+| `fact_sales.csv` | Sales transactions, dates, quantities, and amounts |
+| `dim_customer.csv` | Customer details and demographics |
+| `dim_product.csv` | Product names, categories, costs, and added dates |
+| `dim_date.csv` | Calendar fields used for time-based analysis |

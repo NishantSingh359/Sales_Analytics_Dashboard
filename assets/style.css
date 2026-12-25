@@ -28,3 +28,16 @@ div[data-baseweb="select"] > div{
 div[role="listbox"] ul li{
     font-size:18px !important;
 }
+
+nav ul li a {
+    list-style: none;
+    margin-left: clamp(5px, 2vw, 23px);
+    font-size: clamp(.5rem, 2vw, 1.3rem);
+    text-decoration: none;
+    color: #fff;
+    position: relative;
+}
+
+nav ul li {
+    display: block;
+}
